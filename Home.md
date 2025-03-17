@@ -7,4 +7,8 @@
 
 ## 사용 스택 및 협업 툴
 
+## DDL
+```sql
+create database teamdb;
+```
 
