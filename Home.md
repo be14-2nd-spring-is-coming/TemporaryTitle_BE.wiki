@@ -10,9 +10,9 @@
 ## DDL
 ```sql
 DROP TABLE IF EXISTS report_type;
-DROP TABLE IF EXISTS comment;
 DROP TABLE IF EXISTS likes;
 DROP TABLE IF EXISTS report;
+DROP TABLE IF EXISTS comment;
 DROP TABLE IF EXISTS post_hashtag;
 DROP TABLE IF EXISTS hashtag;
 DROP TABLE IF EXISTS post;
@@ -196,6 +196,7 @@ CREATE TABLE report_type (
     CONSTRAINT FOREIGN KEY (post_id) REFERENCES post(id),
     CONSTRAINT FOREIGN KEY (template_id) REFERENCES template(id)
 ) ENGINE = INNODB;
+
 
 ```
 
