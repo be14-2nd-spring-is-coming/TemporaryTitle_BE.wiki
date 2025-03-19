@@ -200,3 +200,8 @@ CREATE TABLE report_type (
 
 ```
 
+## Dummy Data
+### 회원
+```sql
+
+```
