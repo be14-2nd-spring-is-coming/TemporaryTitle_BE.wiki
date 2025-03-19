@@ -203,5 +203,104 @@ CREATE TABLE report_type (
 ## Dummy Data
 ### 회원
 ```sql
+INSERT INTO user
+(
+  email
+, password
+, name
+, nickname
+, birthday
+, assigned_date
+, is_terms
+) VALUES
+    (
+      "user01@gmail.com"
+    , "pass01"
+    , "변우석"
+    , "커피좋아"
+    , "99/07/18"
+    , "25/03/19"
+    , TRUE
+    );
+
+INSERT INTO user
+(
+  email
+, password
+, name
+, nickname
+, birthday
+, assigned_date
+, is_terms
+) VALUES
+    (
+      "user02@gmail.com"
+    , "pass02"
+    , "정승환"
+    , "음악좋아"
+    , "00/03/09"
+    , "25/03/19"
+    , TRUE
+    );
+
+INSERT INTO user
+(
+  email
+, password
+, name
+, nickname
+, birthday
+, assigned_date
+, is_terms
+) VALUES
+    (
+      "user03@gmail.com"
+    , "pass03"
+    , "조아연"
+    , "고양이좋아"
+    , "98/07/15"
+    , "25/03/19"
+    , TRUE
+    );
+
+INSERT INTO user
+(
+  email
+, password
+, name
+, nickname
+, birthday
+, assigned_date
+, is_terms
+) VALUES
+    (
+      "user04@gmail.com"
+    , "pass04"
+    , "조삼모"
+    , "산책좋아"
+    , "91/01/18"
+    , "25/03/19"
+    , TRUE
+    );
+
+INSERT INTO user
+(
+  email
+, password
+, name
+, nickname
+, birthday
+, assigned_date
+, is_terms
+) VALUES
+    (
+      "user05@gmail.com"
+    , "pass05"
+    , "조윤상"
+    , "과자좋아"
+    , "00/11/04"
+    , "25/03/19"
+    , TRUE
+    );
 
 ```
