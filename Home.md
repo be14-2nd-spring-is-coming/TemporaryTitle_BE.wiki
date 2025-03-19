@@ -1,3 +1,4 @@
+```sql
 DROP TABLE IF EXISTS report_type;
 DROP TABLE IF EXISTS likes;
 DROP TABLE IF EXISTS report;
