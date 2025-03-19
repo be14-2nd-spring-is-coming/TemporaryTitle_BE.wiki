@@ -125,7 +125,7 @@ CREATE TABLE user_template(
     CHECK ( is_copy IN ('Y','N'))
 ) ENGINE = INNODB;
 
-CREATE TABLE POST (
+CREATE TABLE post (
     id INT PRIMARY KEY AUTO_INCREMENT,
     title VARCHAR(255) NOT NULL,
     content VARCHAR(255) NOT NULL,
