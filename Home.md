@@ -489,7 +489,7 @@ VALUES
 
 ### 회원별 프로필 사진 
 ```sql
-INSERT INTO user_profile_image (user_id, image_url)
+INSERT INTO user_profile_image (user_id, url)
 VALUES
     (1, 'https://example.com/images/user1_profile.jpg'),
     (2, 'https://example.com/images/user2_profile.jpg'),
