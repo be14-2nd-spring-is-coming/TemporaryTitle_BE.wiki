@@ -486,3 +486,19 @@ VALUES
     (9, 2),  -- 오서준 (일반 회원)
     (10, 2); -- 박은지 (일반 회원)
 ```
+
+### 회원별 프로필 사진 
+```sql
+INSERT INTO user_profile_image (user_id, image_url)
+VALUES
+    (1, 'https://example.com/images/user1_profile.jpg'),
+    (2, 'https://example.com/images/user2_profile.jpg'),
+    (3, NULL),
+    (4, 'https://example.com/images/user4_profile.jpg'),
+    (5, 'https://example.com/images/user5_profile.jpg'),
+    (6, NULL),
+    (7, 'https://example.com/images/user7_profile.jpg'),
+    (8, 'https://example.com/images/user8_profile.jpg'),
+    (9, NULL),
+    (10, 'https://example.com/images/user10_profile.jpg');
+```
