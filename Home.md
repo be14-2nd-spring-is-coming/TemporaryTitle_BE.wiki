@@ -39,7 +39,7 @@ CREATE TABLE user (
     black_date VARCHAR(255),
     assigned_date VARCHAR(255) NOT NULL,
     delete_date VARCHAR(255),
-    report_count INT,
+    report_count INT DEFAULT 0,
     is_terms BOOLEAN NOT NULL,
     UNIQUE(email),
     UNIQUE(nickname),
